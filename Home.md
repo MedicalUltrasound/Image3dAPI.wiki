@@ -1,6 +1,6 @@
 The 2D/3D image geometry description matches C.8.X.2.1.2 'Transducer Frame of Reference' in DICOM Enhanced Ultrasound (sup 43). All units are in meter [m] with orthogonal axes forming a right-handed coordinate system. Coordinates are relative to the tip of the transducer, with origin at the center of the aperture. The X-axis follow the 1st aperture axis, and the Y-axis point into the imaged body.
 
-![](figures/CoordinateSystem.png)
+[[figures/CoordinateSystem.png]]
 
 The Z-axis follows from the right-hand rule.
 
