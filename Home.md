@@ -11,4 +11,4 @@ It's possible to retrieve the bounding box of the image geometry. You'll then ge
 ![BoundingBox](figures/BoundingBox.png)
 
 ## Raw data
-The underlying "rawdata" samples are not accessible through Image3dAPI. This means that you cannot query for the number of beams, the beam angles nor the number of samples per beam.
+The underlying "rawdata" samples are not accessible through Image3dAPI. This means that you cannot query for the number of beams, the beam angles nor the number of samples per beam. Instead, you request image data with specified resolution within a cube that might or might not match the bounding box. 
